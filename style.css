@@ -1,0 +1,99 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    position: relative;
+}
+img {
+    position: absolute;
+    top: 45px;
+    left: 125px;
+    height: 500px;
+    width: 500px;
+}
+.form-area {
+    width : 300px;
+    position: absolute;
+    padding: 50px;
+    padding-top: 130px;
+    top: 0;
+    right: 25%;
+    justify-content: center;
+    align-items: center;
+    border-left: 2px solid #e3e3e3;
+    border-bottom: 2px solid #e3e3e3;
+}
+.form-inputs {
+    margin: 10px;
+    height: 50px;
+    width: 500px;
+    border-radius: 15px;
+    border: 1px solid;
+}
+#fb-logo {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    font-size: 60px;
+    color: #0165E1;
+}
+
+#text {
+    font-family: 'Facebook Sans', sans-serif;
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    top: 290px;
+    left: 40px;
+    font-size: 50px;
+    font-weight: 600;
+}
+.line1-3 {
+    display: block;
+}
+#colored-text {
+    color: #0165E1;
+}
+#loginBtn {
+    color: white;
+    background-color: #0165E1;
+    border: none;
+    border-radius: 25px;
+}
+
+#emailornumberInput, #passwordInput {
+    border: 1.5px solid #e3e3e3;
+}
+#forgottenpasswrd {
+    border: none;
+    background-color: white;
+    border-radius: 25px;
+}
+#forgottenpasswrd:hover {
+    background-color: #f2f2f2;
+}
+#createnewacc {
+    border: 1px solid #0165E1;
+    color: #0165E1;
+    background-color: white;
+    border-radius: 25px;
+}
+#createnewacc:hover {
+    background-color: #f2f2f2;
+}
+h2 {
+    font-family: 'Facebook Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    padding-bottom: 15px;
+}
+footer {
+    position: relative;
+    top: 600px;
+}
+.foot {
+    
+}
